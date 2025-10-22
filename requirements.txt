@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+openai
+python-dotenv
+pandas
+matplotlib
+streamlit
+langchain-ollama
+reportlab
